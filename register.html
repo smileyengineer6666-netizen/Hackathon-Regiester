@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for CODESTROM - 24 Hours Online Ideathon">
+    <title>Register | CODESTROM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                CODE<span class="logo-highlight">STROM</span>
+            </a>
+            <a href="index.html" class="nav-btn"
+                style="background: transparent; border: 1px solid rgba(255,255,255,0.2);">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <section class="reg-section">
+        <div class="tech-bg">
+            <div class="grid-overlay"></div>
+        </div>
+
+        <div class="container">
+            <!-- Registration Closed Banner (Hidden by default) -->
+            <div id="registrationClosedBanner" class="reg-closed-banner">
+                <i class="fas fa-lock reg-closed-icon" style="color: var(--text-muted);"></i>
+                <h2 style="margin-bottom: 20px;">Registration Closed</h2>
+                <p style="color: var(--text-muted); margin-bottom: 30px;">Thank you for your interest. The registration
+                    period for CODESTROM has ended.</p>
+                <a href="index.html" class="btn-primary">Return Home</a>
+            </div>
+
+            <!-- Registration Form Area -->
+            <div id="registrationContent">
+                <div class="registration-header">
+                    <h1 class="hero-title" style="font-size: 3rem;">Team <span class="gradient-text">Registration</span>
+                    </h1>
+                    <p class="hero-subtitle" style="margin-bottom: 20px;">Register your team (2–4 members) for the
+                        24-hour online ideathon.</p>
+                </div>
+
+                <!-- Eligibility Notice -->
+                <div class="eligibility-notice">
+                    <i class="fas fa-exclamation-circle eligibility-icon"></i>
+                    <div>
+                        <strong>Eligibility Requirement</strong><br>
+                        Only Engineering Students are eligible to participate in this event.
+                    </div>
+                </div>
+
+                <div class="reg-form-card">
+                    <form id="registrationForm">
+                        <!-- Team Info -->
+                        <div class="heading-row">
+                            <h3><i class="fas fa-users"></i> Team Information</h3>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Team Name *</label>
+                            <input type="text" name="Team Name" class="form-input" required
+                                placeholder="e.g. Code Warriors">
+                        </div>
+
+                        <!-- Leader Info -->
+                        <div class="heading-row" style="margin-top: 40px;">
+                            <h3><i class="fas fa-user-astronaut"></i> Team Leader</h3>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Leader Name *</label>
+                            <input type="text" name="Leader Name" class="form-input" required placeholder="Full Name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" name="Email" class="form-input" required
+                                    placeholder="email@college.edu">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone Number *</label>
+                                <input type="tel" name="Phone" class="form-input" required placeholder="+91 XXXXXXXXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">LinkedIn Profile *</label>
+                                <input type="url" name="LinkedIn" class="form-input" required
+                                    placeholder="https://linkedin.com/in/...">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">GitHub Profile *</label>
+                                <input type="url" name="GitHub" class="form-input" required
+                                    placeholder="https://github.com/...">
+                            </div>
+                        </div>
+
+                        <!-- Members -->
+                        <div class="heading-row" style="margin-top: 40px;">
+                            <h3><i class="fas fa-user-friends"></i> Team Members</h3>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Member 2 Name *</label>
+                            <input type="text" name="Member2" class="form-input" required placeholder="Full Name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Member 3 Name (Optional)</label>
+                                <input type="text" name="Member3" class="form-input" placeholder="Full Name">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Member 4 Name (Optional)</label>
+                                <input type="text" name="Member4" class="form-input" placeholder="Full Name">
+                            </div>
+                        </div>
+
+                        <!-- Confimation -->
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="eligibilityConfirm" class="checkbox-input" required>
+                            <label for="eligibilityConfirm" class="checkbox-label">
+                                I confirm that all team members are <strong>Engineering Students</strong> and meet the
+                                eligibility criteria.
+                            </label>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="btn-primary"
+                            style="width: 100%; justify-content: center;">
+                            <span class="btn-text">Submit Registration</span>
+                            <span class="btn-loader" style="display: none;"><i class="fas fa-spinner fa-spin"></i>
+                                Processing...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal"
+        style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 2000; align-items: center; justify-content: center;">
+        <div
+            style="background: var(--bg-card); padding: 40px; border-radius: 20px; border: 1px solid var(--primary); text-align: center; max-width: 400px; backdrop-filter: blur(20px);">
+            <div style="font-size: 4rem; color: var(--secondary); margin-bottom: 20px;">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2 style="margin-bottom: 10px;">Registration Successful!</h2>
+            <p style="color: var(--text-muted); margin-bottom: 30px;">Your team has been registered. We have sent a
+                confirmation email to the team leader.</p>
+            <button onclick="window.location.href='index.html'" class="btn-primary">Back to Home</button>
+        </div>
+    </div>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init("ebLVHjKvSW7rh8RlC");
+        })();
+    </script>
+    <script src="register.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deploy CODESTROM Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        .method {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .method:hover {
+            transform: translateX(5px);
+        }
+
+        .method h2 {
+            color: #333;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.7em;
+            font-weight: bold;
+        }
+
+        .recommended {
+            background: #10b981;
+        }
+
+        .method p {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .steps {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .steps ol {
+            margin-left: 20px;
+        }
+
+        .steps li {
+            margin-bottom: 10px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .alert {
+            background: #fef3c7;
+            border-left: 5px solid #f59e0b;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .alert strong {
+            color: #92400e;
+        }
+
+        code {
+            background: #e5e7eb;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #dc2626;
+        }
+
+        .folder-path {
+            background: #dbeafe;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-family: monospace;
+            color: #1e40af;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🚀 Deploy Your CODESTROM Website</h1>
+        <p class="subtitle">Choose the easiest method to get your website live in minutes!</p>
+
+        <div class="alert">
+            <strong>⚠️ Important:</strong> Your project folder is located at: <code>e:\red club register</code>
+        </div>
+
+        <!-- Method 1: Netlify Drop -->
+        <div class="method">
+            <h2>
+                <span>1. Netlify Drop</span>
+                <span class="badge recommended">RECOMMENDED</span>
+            </h2>
+            <p><strong>⏱️ Time: 2 minutes | 💰 Cost: Free | 🛠️ Difficulty: Easiest</strong></p>
+
+            <div class="steps">
+                <ol>
+                    <li>Click the button below to open Netlify Drop</li>
+                    <li>Sign up/login (free account)</li>
+                    <li>Drag and drop your entire <code>red club register</code> folder</li>
+                    <li>Get instant live URL like: <code>your-site.netlify.app</code></li>
+                    <li>Done! ✅</li>
+                </ol>
+            </div>
+
+            <a href="https://app.netlify.com/drop" target="_blank" class="btn">Open Netlify Drop →</a>
+        </div>
+
+        <!-- Method 2: Vercel -->
+        <div class="method">
+            <h2>
+                <span>2. Vercel</span>
+                <span class="badge">FAST</span>
+            </h2>
+            <p><strong>⏱️ Time: 3 minutes | 💰 Cost: Free | 🛠️ Difficulty: Easy</strong></p>
+
+            <div class="steps">
+                <ol>
+                    <li>Click the button below to open Vercel</li>
+                    <li>Sign up with GitHub/GitLab/Bitbucket</li>
+                    <li>Click "Add New Project"</li>
+                    <li>Import your project or drag & drop files</li>
+                    <li>Click "Deploy"</li>
+                    <li>Get live URL: <code>your-site.vercel.app</code></li>
+                </ol>
+            </div>
+
+            <a href="https://vercel.com/new" target="_blank" class="btn">Open Vercel →</a>
+        </div>
+
+        <!-- Method 3: GitHub Pages -->
+        <div class="method">
+            <h2>
+                <span>3. GitHub Pages</span>
+                <span class="badge">FREE FOREVER</span>
+            </h2>
+            <p><strong>⏱️ Time: 5 minutes | 💰 Cost: Free | 🛠️ Difficulty: Medium</strong></p>
+
+            <div class="steps">
+                <ol>
+                    <li>Create a GitHub account at <a href="https://github.com" target="_blank">github.com</a></li>
+                    <li>Create a new repository named "codestrom-hackathon"</li>
+                    <li>Upload all your files from <code>red club register</code> folder</li>
+                    <li>Go to Settings → Pages</li>
+                    <li>Select "main" branch and "/" root</li>
+                    <li>Save and wait 1-2 minutes</li>
+                    <li>Your site will be at: <code>username.github.io/codestrom-hackathon</code></li>
+                </ol>
+            </div>
+
+            <a href="https://github.com/new" target="_blank" class="btn">Create GitHub Repo →</a>
+        </div>
+
+        <!-- Method 4: Render -->
+        <div class="method">
+            <h2>
+                <span>4. Render</span>
+            </h2>
+            <p><strong>⏱️ Time: 3 minutes | 💰 Cost: Free | 🛠️ Difficulty: Easy</strong></p>
+
+            <div class="steps">
+                <ol>
+                    <li>Click the button below to open Render</li>
+                    <li>Sign up with GitHub/GitLab</li>
+                    <li>Click "New Static Site"</li>
+                    <li>Connect your repository or upload files</li>
+                    <li>Deploy automatically</li>
+                </ol>
+            </div>
+
+            <a href="https://render.com" target="_blank" class="btn">Open Render →</a>
+        </div>
+
+        <div class="folder-path">
+            📁 Your project folder: e:\red club register
+        </div>
+
+        <div class="alert">
+            <strong>💡 Pro Tip:</strong> After deployment, remember to update the Google Apps Script URL in
+            <code>script.js</code> for the registration form to work!
+        </div>
+    </div>
+</body>
+
+</html>
