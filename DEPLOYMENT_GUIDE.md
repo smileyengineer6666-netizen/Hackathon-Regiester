@@ -142,9 +142,9 @@ Your registration form will work via Google Apps Script (as configured in README
 ## 📞 Support
 
 For deployment issues:
-- Email: alfiyatechnologyservices@gmail.com
+- Email: contact@trecentatechnologies.com
 - Phone: +91 6369825791
 
 ---
 
-**Made with ❤️ for CODESTROM by Alfiya Technologies**
+**Made with ❤️ for CODESTROM by Trecenta Technologies**

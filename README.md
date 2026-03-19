@@ -62,7 +62,7 @@ function doPost(e) {
 }
 
 function sendConfirmationEmail(data) {
-  const recipientEmail = 'alfiyatechnologyservices@gmail.com';
+  const recipientEmail = 'contact@trecentatechnologies.com';
   const subject = `New CODESTROM Registration: ${data.teamName}`;
   
   const emailBody = `
@@ -91,7 +91,7 @@ function sendConfirmationEmail(data) {
     This is an automated email from CODESTROM Registration System.
   `;
   
-  // Send to Alfiya Technologies
+  // Send to Trecenta Technologies
   GmailApp.sendEmail(recipientEmail, subject, emailBody);
   
   // Send confirmation to team leader
@@ -104,25 +104,25 @@ function sendConfirmationEmail(data) {
     We have successfully received your registration. Our team will review your submission and send further details to ${data.leaderEmail}.
     
     Event Details:
-    - Registration Deadline: March 1, 2026, 11:59 PM
-    - Submission Deadline: March 10, 2026, 11:59 PM
-    - Shortlist Announcement: March 15, 2026
+    - Registration Deadline: April 2, 2026, 12:00 PM
+    - Abstract Submission: April 6, 2026, 12:00 PM
+    - Shortlist Announcement: April 7, 2026
     
     Important Information:
     - Mode: 100% Online Event
     - Duration: 24 Hours
     - Prize Pool: ₹60,000
     
-    For any queries, contact us at alfiyatechnologyservices@gmail.com or call +91 6369825791.
+    For any queries, contact us at contact@trecentatechnologies.com or call +91 6369825791.
     
     Best regards,
-    ALFIYA TECHNOLOGIES
+    TRECENTA TECHNOLOGIES
     
     ---
     Follow us:
-    LinkedIn: https://www.linkedin.com/company/alfiya-tech/
-    Instagram: https://www.instagram.com/alfiya_tech
-    X: https://x.com/Alfiya_Tech
+    LinkedIn: https://www.linkedin.com/company/trecenta-tech/
+    Instagram: https://www.instagram.com/trecenta_tech
+    X: https://x.com/Trecenta_Tech
   `;
   
   GmailApp.sendEmail(data.leaderEmail, leaderSubject, leaderBody);
@@ -241,7 +241,7 @@ Edit CSS variables in `style.css`:
 ```css
 :root {
     --primary-color: #6366f1;
-    --secondary-color: #8b5cf6;
+    --secondary-color: #d75cf6ff;
     --accent-color: #ec4899;
 }
 ```
@@ -257,7 +257,7 @@ const deadline = new Date('2026-03-01T23:59:59').getTime();
 ## 📞 Support
 
 For any issues, contact:
-- Email: alfiyatechnologyservices@gmail.com
+- Email: contact@trecentatechnologies.com
 - Phone: +91 6369825791
 
 ---
@@ -277,4 +277,4 @@ For any issues, contact:
 
 ---
 
-**Made with ❤️ for CODESTROM by Alfiya Technologies**
+**Made with ❤️ for CODESTROM by Trecenta Technologies**

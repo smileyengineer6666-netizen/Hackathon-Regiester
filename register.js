@@ -1,6 +1,6 @@
 // ─── Configuration ───────────────────────────────────────────────────────────
 const SHEETDB_URL = 'https://sheetdb.io/api/v1/lt7jod8971khb';
-const DEADLINE = new Date('2026-03-01T23:59:59').getTime();
+const DEADLINE = new Date('2026-04-02T12:00:00').getTime();
 
 // ─── Deadline Check ───────────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {
