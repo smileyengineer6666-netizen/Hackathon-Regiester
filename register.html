@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Register for ANTIGRAVITY - 24 Hours Online Ideathon">
-    <title>Register | ANTIGRAVITY</title>
+    <meta name="description" content="Register for Tech Hackathon - 24 Hours Online Ideathon">
+    <title>Register | Tech Hackathon</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -109,7 +109,7 @@
                 <input type="text" name="member3" placeholder="Member 3 Name (Optional)">
                 <input type="text" name="member4" placeholder="Member 4 Name (Optional)">
 
-                <button type="button" id="submitBtn" onclick="sendData()">Register for Antigravity</button>
+                <button type="button" id="submitBtn" onclick="sendData()">Register for Event</button>
             </form>
         </div>
     </div>
@@ -133,12 +133,12 @@
                 .then(response => {
                     alert("Registration Successful! Please check your email.");
                     form.reset();
-                    btn.innerText = "Register for Antigravity";
+                    btn.innerText = "Register for Event";
                     btn.disabled = false;
                 })
                 .catch(error => {
                     alert("Something went wrong. Please check your internet connection.");
-                    btn.innerText = "Register for Antigravity";
+                    btn.innerText = "Register for Event";
                     btn.disabled = false;
                 });
         }
