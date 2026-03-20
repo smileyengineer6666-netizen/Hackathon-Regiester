@@ -1,6 +1,6 @@
 // CODESTROM Script
 
-const DEADLINE = new Date('2026-04-02T12:00:00').getTime();
+const DEADLINE = new Date('2026-04-03T23:59:59').getTime();
 
 // Countdown Timer
 function updateCountdown() {
@@ -42,7 +42,7 @@ function disableRegistrationLinks() {
 
         btn.addEventListener('click', (e) => {
             e.preventDefault();
-            alert('Registration for CODESTROM has closed.');
+            alert('Registration has closed.');
         });
     });
 }
