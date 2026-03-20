@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Timeline / Schedule</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1a1a2e;
+            /* Antigravity dark futuristic theme */
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 50px 0;
+            background-image: radial-gradient(circle at top right, #16213e 0%, #1a1a2e 100%);
+        }
+
+        .timeline-date {
+            font-weight: bold;
+            color: #e94560;
+            /* Highlight dates */
+            display: inline-block;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #e94560, #d83a56);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center; font-size: 2.5rem; margin-bottom: 10px;">Antigravity
+                <span class="gradient-text">Event Schedule</span></h2>
+            <p class="section-subtitle" style="text-align:center; color: #aaa; margin-bottom: 50px;">Mark your
+                calendars. The journey into the future begins soon.</p>
+
+            <div class="timeline">
+                <!-- Item 1 -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 20/03/2026 - 02/04/2026 (Closes
+                            at 12:00 PM)</span>
+                        <h3 class="timeline-title">Registration Window</h3>
+                        <p class="timeline-desc">Secure your spot in the Antigravity event before the portal closes.
+                            Build your team and get ready.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date"><i class="fas fa-file-code"></i> 03/04/2026 at 3:00 PM</span>
+                        <h3 class="timeline-title">Problem Statement Release</h3>
+                        <p class="timeline-desc">The challenges are unveiled. Review the core problems and start
+                            brainstorming your innovative solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date"><i class="fas fa-upload"></i> 04/04/2026 - 06/04/2026 (Closes at
+                            12:00 PM)</span>
+                        <h3 class="timeline-title">Abstract Submission</h3>
+                        <p class="timeline-desc">Submit your initial ideas and project proposals. Let us know how you
+                            plan to tackle the challenge.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date"><i class="fas fa-bullhorn"></i> 07/04/2026 at 7:00 PM</span>
+                        <h3 class="timeline-title">Shortlist Announcement</h3>
+                        <p class="timeline-desc">Find out if your team has been selected! The top abstracts will qualify
+                            for the grand finale.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date"><i class="fas fa-trophy"></i> 11/04/2026</span>
+                        <h3 class="timeline-title">Online Event / Finale</h3>
+                        <p class="timeline-desc">The ultimate showdown. Present your completed solutions online to our
+                            panel of tech experts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+    </script>
+</body>
+
+</html>

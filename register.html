@@ -4,19 +4,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Register for CODESTROM - 24 Hours Online Ideathon">
-    <title>Register | CODESTROM</title>
+    <meta name="description" content="Register for ANTIGRAVITY - 24 Hours Online Ideathon">
+    <title>Register | ANTIGRAVITY</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .form-container {
+            max-width: 500px;
+            background: rgba(22, 33, 62, 0.8);
+            padding: 30px;
+            border-radius: 20px;
+            margin: 40px auto;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(233, 69, 96, 0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #e94560;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            box-sizing: border-box;
+            background-color: rgba(255, 255, 255, 0.05);
+            color: #fff;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #e94560;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #e94560;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(233, 69, 96, 0.3);
+        }
+
+        button:hover {
+            background-color: #d83a56;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(233, 69, 96, 0.5);
+        }
+
+        button:disabled {
+            background-color: #555;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+    </style>
 </head>
 
-<body>
+<body class="reg-page">
 
     <!-- Navigation -->
     <nav class="navbar scrolled">
         <div class="container nav-content">
             <a href="index.html" class="logo">
-                CODE<span class="logo-highlight">STROM</span>
+                ANTI<span class="logo-highlight">GRAVITY</span>
             </a>
             <a href="index.html" class="nav-btn"
                 style="background: transparent; border: 1px solid rgba(255,255,255,0.2);">
@@ -25,152 +90,60 @@
         </div>
     </nav>
 
-    <section class="reg-section">
-        <div class="tech-bg">
-            <div class="grid-overlay"></div>
-        </div>
+    <div class="tech-bg">
+        <div class="grid-overlay"></div>
+    </div>
 
-        <div class="container">
-            <!-- Registration Closed Banner (Hidden by default) -->
-            <div id="registrationClosedBanner" class="reg-closed-banner">
-                <i class="fas fa-lock reg-closed-icon" style="color: var(--text-muted);"></i>
-                <h2 style="margin-bottom: 20px;">Registration Closed</h2>
-                <p style="color: var(--text-muted); margin-bottom: 30px;">Thank you for your interest. The registration
-                    period for CODESTROM has ended.</p>
-                <a href="index.html" class="btn-primary">Return Home</a>
-            </div>
+    <div class="container" style="padding-top: 100px; position: relative; z-index: 10;">
+        <div class="form-container">
+            <h2>Registration</h2>
 
-            <!-- Registration Form Area -->
-            <div id="registrationContent">
-                <div class="registration-header">
-                    <h1 class="hero-title" style="font-size: 3rem;">Team <span class="gradient-text">Registration</span>
-                    </h1>
-                    <p class="hero-subtitle" style="margin-bottom: 20px;">Register your team (2–4 members) for the
-                        24-hour online ideathon.</p>
-                </div>
+            <form id="hackathonForm">
+                <input type="text" name="teamName" placeholder="Team Name" required>
+                <input type="text" name="leaderName" placeholder="Leader Name" required>
+                <input type="email" name="emailId" placeholder="Leader Email ID" required>
+                <input type="text" name="phoneNo" placeholder="Phone Number" required>
+                <input type="text" name="linkedin" placeholder="LinkedIn Profile Link (Optional)">
+                <input type="text" name="github" placeholder="GitHub ID (Optional)">
+                <input type="text" name="member2" placeholder="Member 2 Name (Optional)">
+                <input type="text" name="member3" placeholder="Member 3 Name (Optional)">
+                <input type="text" name="member4" placeholder="Member 4 Name (Optional)">
 
-                <!-- Eligibility Notice -->
-                <div class="eligibility-notice">
-                    <i class="fas fa-exclamation-circle eligibility-icon"></i>
-                    <div>
-                        <strong>Eligibility Requirement</strong><br>
-                        Only Engineering Students are eligible to participate in this event.
-                    </div>
-                </div>
-
-                <div class="reg-form-card">
-                    <form id="registrationForm">
-                        <!-- Team Info -->
-                        <div class="heading-row">
-                            <h3><i class="fas fa-users"></i> Team Information</h3>
-                        </div>
-
-                        <div class="form-group">
-                            <label class="form-label">Team Name *</label>
-                            <input type="text" name="Team Name" class="form-input" required
-                                placeholder="e.g. Code Warriors">
-                        </div>
-
-                        <!-- Leader Info -->
-                        <div class="heading-row" style="margin-top: 40px;">
-                            <h3><i class="fas fa-user-astronaut"></i> Team Leader</h3>
-                        </div>
-
-                        <div class="form-group">
-                            <label class="form-label">Leader Name *</label>
-                            <input type="text" name="Leader Name" class="form-input" required placeholder="Full Name">
-                        </div>
-
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label class="form-label">Email Address *</label>
-                                <input type="email" name="Email" class="form-input" required
-                                    placeholder="email@college.edu">
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label">Phone Number *</label>
-                                <input type="tel" name="Phone" class="form-input" required placeholder="+91 XXXXXXXXXX">
-                            </div>
-                        </div>
-
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label class="form-label">LinkedIn Profile *</label>
-                                <input type="url" name="LinkedIn" class="form-input" required
-                                    placeholder="https://linkedin.com/in/...">
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label">GitHub Profile *</label>
-                                <input type="url" name="GitHub" class="form-input" required
-                                    placeholder="https://github.com/...">
-                            </div>
-                        </div>
-
-                        <!-- Members -->
-                        <div class="heading-row" style="margin-top: 40px;">
-                            <h3><i class="fas fa-user-friends"></i> Team Members</h3>
-                        </div>
-
-                        <div class="form-group">
-                            <label class="form-label">Member 2 Name *</label>
-                            <input type="text" name="Member2" class="form-input" required placeholder="Full Name">
-                        </div>
-
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label class="form-label">Member 3 Name (Optional)</label>
-                                <input type="text" name="Member3" class="form-input" placeholder="Full Name">
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label">Member 4 Name (Optional)</label>
-                                <input type="text" name="Member4" class="form-input" placeholder="Full Name">
-                            </div>
-                        </div>
-
-                        <!-- Confimation -->
-                        <div class="checkbox-group">
-                            <input type="checkbox" id="eligibilityConfirm" class="checkbox-input" required>
-                            <label for="eligibilityConfirm" class="checkbox-label">
-                                I confirm that all team members are <strong>Engineering Students</strong> and meet the
-                                eligibility criteria.
-                            </label>
-                        </div>
-
-                        <button type="submit" id="submitBtn" class="btn-primary"
-                            style="width: 100%; justify-content: center;">
-                            <span class="btn-text">Submit Registration</span>
-                            <span class="btn-loader" style="display: none;"><i class="fas fa-spinner fa-spin"></i>
-                                Processing...</span>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Success Modal -->
-    <div id="successModal"
-        style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 2000; align-items: center; justify-content: center;">
-        <div
-            style="background: var(--bg-card); padding: 40px; border-radius: 20px; border: 1px solid var(--primary); text-align: center; max-width: 400px; backdrop-filter: blur(20px);">
-            <div style="font-size: 4rem; color: var(--secondary); margin-bottom: 20px;">
-                <i class="fas fa-check-circle"></i>
-            </div>
-            <h2 style="margin-bottom: 10px;">Registration Successful!</h2>
-            <p style="color: var(--text-muted); margin-bottom: 30px;">Your team has been registered. We have sent a
-                confirmation email to the team leader.</p>
-            <button onclick="window.location.href='index.html'" class="btn-primary">Back to Home</button>
+                <button type="button" id="submitBtn" onclick="sendData()">Register for Antigravity</button>
+            </form>
         </div>
     </div>
 
-    <!-- EmailJS SDK -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script type="text/javascript">
-        (function () {
-            emailjs.init("ebLVHjKvSW7rh8RlC");
-        })();
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxGHz624ERUtLbagJccEuNgTmeok8FsVnfMwASLZVrd-wHI4xKUTwi7MDCIk-fDzI3dqg/exec';
+
+        function sendData() {
+            const form = document.getElementById('hackathonForm');
+            const btn = document.getElementById('submitBtn');
+
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            btn.innerText = "Submitting... Please wait";
+            btn.disabled = true;
+
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    alert("Registration Successful! Please check your email.");
+                    form.reset();
+                    btn.innerText = "Register for Antigravity";
+                    btn.disabled = false;
+                })
+                .catch(error => {
+                    alert("Something went wrong. Please check your internet connection.");
+                    btn.innerText = "Register for Antigravity";
+                    btn.disabled = false;
+                });
+        }
     </script>
-    <script src="register.js"></script>
+
 </body>
 
 </html>
